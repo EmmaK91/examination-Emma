@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemma hos Emma</title>
+  <link rel="stylesheet" href="css/style-index.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Hemma hos Emma</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="meny.html">Lunchmeny</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <img src="img/matbild.webp" alt="Lunchbord med hemlagad mat" />
+    <div class="hero-text">
+      <h2>Hemlagat varje dag</h2>
+      <p>Välkommen till Hemma hos Emma – där allt är hemlagat med kärlek.</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <h2>Välkommen!</h2>
+      <p>Lunchmenyn är alltid fylld med spännande rätter!</p>
+    </section>
+
+    <section>
+  <h2>Om oss</h2>
+  <p>En mysig lunchrestaurang med fokus på hemlagad mat och lokala råvaror.</p>
+  <p>
+    Vi erbjuder även catering, konferenser, bröllop och andra evenemang –
+    <a href="#kontakt" class="kontakt-lank">kontakta oss</a> för mer information.
+  </p>
+</section>
+
+
+<section id="kontakt" class="full-width kontaktsektion hidden">
+  <h2>Kontakta oss</h2>
+  <form id="kontaktForm">
+    <label for="namn">Namn:</label>
+    <input type="text" id="namn" name="namn" required />
+
+    <label for="email">E-post:</label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="meddelande">Meddelande:</label>
+    <textarea id="meddelande" name="meddelande" rows="4" required></textarea>
+
+    <button type="submit">Skicka</button>
+  </form>
+</section>
+
+
+    <section class="galleri full-width">
+      <h2>Se våra rätter</h2>
+      <div class="galleri-bilder">
+        <img src="img/kottbullar-potatispure-graddsas-inlagd-gurka-och-rarorda-lingon.jpg" alt="Bild på köttbullar" />
+        <img src="img/brodbild.jpg" alt="Bild på bröd" />
+        <img src="img/lunchbild.webp" alt="Bild på lunch" />
+      </div>
+    </section>
+
+    <section class="full-width">
+      <h2>Dagens lunch</h2>
+      <button id="toggleLunchBtn">Visa/Dölj</button>
+      <div id="dagensLunch" class="hidden">
+        <p id="dagensLunchText"></p>
+        <button id="likeBtn">❤️ Gilla (<span id="likeCount">0</span>)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Hemma hos Emma</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
