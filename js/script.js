@@ -17,7 +17,7 @@ const lunchText = document.querySelector("#dagensLunchText");
 
 if (lunchText) {
   if (dagensRätt) {
-    lunchText.textContent = `Dagens rätt: ${dagensRätt.rätt}`;
+    lunchText.textContent = `Dagens rätt: ${dagensRätt.rätt}`;   //* Template literals
   } else {
     lunchText.textContent = "Vi har stängt idag. Välkommen tillbaka på måndag!";
   }
@@ -25,7 +25,7 @@ if (lunchText) {
 
 // === Loopa igenom hela menyn med .forEach() och logga till konsolen ===
  
-lunchmeny.forEach(({ dag, rätt }) => {
+lunchmeny.forEach(({ dag, rätt }) => {  //* Destructuring
   console.log(`Dag: ${dag}, Rätt: ${rätt}`);
 });
 
